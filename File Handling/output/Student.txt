@@ -1,0 +1,6 @@
+Name: rana
+Age: 20
+Matric Marks: 1110
+Fsc Marks: 1200
+Ecat Marks: 400
+
